@@ -18,8 +18,8 @@ const channels = [
   },
   {
     name: "LinkedIn",
-    value: "mathew-eluwole",
-    href: "https://www.linkedin.com/in/mathew-eluwole-59063721a/",
+    value: "elusiyan-eluwole",
+    href: "https://www.linkedin.com/in/elusiyan-eluwole-59063721a/",
     icon: (
       <path d="M6.9 8.4H3.6V20h3.3V8.4ZM5.3 3.5a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 0 0 0-3.8ZM20.4 20h-3.3v-6c0-1.4 0-3.3-2-3.3s-2.3 1.6-2.3 3.2V20H9.5V8.4h3.2v1.6h.1c.4-.8 1.6-1.7 3.2-1.7 3.4 0 4.4 2.2 4.4 5.2V20Z" />
     )

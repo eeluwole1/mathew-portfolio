@@ -236,7 +236,7 @@ export default function Home() {
               GitHub
             </a>
             <a
-              href="https://www.linkedin.com/in/mathew-eluwole-59063721a/"
+              href="https://www.linkedin.com/in/elusiyan-eluwole-59063721a/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-[#2f6fb8] hover:underline underline-offset-4"

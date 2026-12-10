@@ -5,7 +5,7 @@ export default function Footer() {
         <span>© {new Date().getFullYear()} Elusiyan Mathew Eluwole</span>
         <div className="flex gap-4">
           <a className="hover:underline" href="https://github.com/eeluwole1" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <a className="hover:underline" href="https://www.linkedin.com/in/mathew-eluwole-59063721a/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a className="hover:underline" href="https://www.linkedin.com/in/elusiyan-eluwole-59063721a/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         </div>
       </div>
     </footer>

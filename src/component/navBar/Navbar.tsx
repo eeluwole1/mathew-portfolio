@@ -4,7 +4,7 @@ const base =
   "px-3 py-2 rounded-md text-sm font-medium transition-colors duration-200";
 const getLinkClass = ({ isActive }: { isActive: boolean }) =>
   isActive
-    ? `${base} bg-black text-white`
+    ? `${base} bg-[#0f2236] text-white`
     : `${base} text-black hover:bg-gray-100`;
 
 export default function Navbar() {
@@ -14,9 +14,17 @@ export default function Navbar() {
         {/* Brand */}
         <Link
           to="/"
-          className="font-bold tracking-tight text-black hover:opacity-80 transition"
+          className="flex items-center gap-3 whitespace-nowrap font-bold tracking-tight text-black hover:opacity-80 transition"
         >
-          Mathew Eluwole
+          <img
+            src={`${import.meta.env.BASE_URL}logo.svg`}
+            alt=""
+            width={53}
+            height={28}
+            className="h-7 w-auto"
+          />
+          <span className="hidden sm:inline">Elusiyan Mathew Eluwole</span>
+          <span className="sr-only sm:hidden">Elusiyan Mathew Eluwole</span>
         </Link>
 
         {/* Nav Links */}

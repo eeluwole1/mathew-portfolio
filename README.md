@@ -33,4 +33,4 @@ npm run build    # type-checks, then builds to dist/
 
 ## Contact
 
-elusiyan.m.eluwole@gmail.com · [LinkedIn](https://www.linkedin.com/in/mathew-eluwole-59063721a/) · [GitHub](https://github.com/eeluwole1)
+elusiyan.m.eluwole@gmail.com · [LinkedIn](https://www.linkedin.com/in/elusiyan-eluwole-59063721a/) · [GitHub](https://github.com/eeluwole1)
