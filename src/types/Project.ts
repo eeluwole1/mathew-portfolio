@@ -11,8 +11,12 @@ export type Project = {
   tagline: string;
   status: "completed" | "in-progress";
   stack: string[];
-  /** Filter tabs this project appears under (lowercase): "salesforce", "web", "api", "school". */
+  /** Filter tabs this project appears under (lowercase): "salesforce", "web", "api". */
   categories: string[];
   highlights?: string[];
+  /** Screenshot under public/, e.g. "projects/bandledger.jpg" (720×450). */
+  image?: { src: string; alt: string };
+  /** Shown under the buttons, e.g. that a free-tier demo is slow to wake. */
+  note?: string;
   links: ProjectLink[];
 };

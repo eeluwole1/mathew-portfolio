@@ -1,5 +1,4 @@
 import { Link } from "react-router-dom";
-import { useTypewriter } from "../hooks/useTypewriter";
 import Reveal from "../component/reveal/Reveal";
 
 const skills = [
@@ -7,21 +6,14 @@ const skills = [
   "Spring Boot",
   "C#",
   "ASP.NET Core",
-  "Salesforce",
-  "Apex",
-  "LWC",
+  "SQL",
   "Angular",
   "React",
   "TypeScript",
-  "SQL",
-  "Kafka",
-  "Azure",
-  "AWS",
-  "Docker",
-  "Kubernetes"
+  "Salesforce (Apex, LWC)",
+  "Azure"
 ] as const;
 
-const roles = ["Software Developer", "Full-Stack Engineer", "Salesforce Developer", "Royal WoleSax 🎷"] as const;
 
 type Job = {
   company: string;
@@ -43,17 +35,17 @@ const experience: Job[] = [
     location: "Winnipeg, MB",
     dates: "Aug 2026 – Present",
     summary:
-      "Building and shipping my own financial-services software end to end, from data model and security to cloud deployment.",
+      "Building and running web products for my own company and for clients, from the data model and security to cloud deployment.",
     bullets: [
-      "AdvisorFlow CRM: a financial-advisory CRM on Salesforce (Household record type, 7-stage sales process, record-triggered Flow, Apex tests, Lightning Web Component) with an ASP.NET Core API and an Angular app",
-      "Secured AdvisorFlow changes with Microsoft Entra ID sign-in and an Advisor role, recording the acting advisor on every Salesforce change",
-      "Automated CI/CD with GitHub Actions: Salesforce metadata validation and all Apex tests as a least-privilege user, then deployment to Azure",
-      "LedgerApp: a personal finance app with an Angular front end and an ASP.NET Core / EF Core API on Azure SQL, with JWT auth and per-user data isolation"
+      "BandLedger: a live app for bandleaders, church music teams and event planners to track client payments, player payouts and expenses in naira, Canadian and US dollars, with Stripe and Paystack plans (ASP.NET Core / EF Core on Azure SQL, Angular)",
+      "AdvisorFlow CRM: a financial-advisory CRM on Salesforce (record-triggered Flow, Apex with bulk tests, Lightning Web Component) with an ASP.NET Core API, an Angular app and Microsoft Entra ID sign-in that records the acting advisor on every change",
+      "Priscy Crunch (client, in progress): an online shop for a Winnipeg granola brand, with Stripe Checkout confirmed by signed webhooks, stock control and an order admin (.NET 10, Azure SQL, Angular)",
+      "CI/CD with GitHub Actions for every product: tests, vulnerable-package checks and deployment to Azure"
     ],
-    stack: ["Salesforce", "Apex", "LWC", "ASP.NET Core", "Angular", "Microsoft Entra ID", "Azure", "GitHub Actions"],
+    stack: ["ASP.NET Core", "Angular", "Azure SQL", "Salesforce", "Apex", "Stripe", "Azure", "GitHub Actions"],
     products: [
-      { name: "AdvisorFlow", url: "https://zealous-pebble-02abce610.4.azurestaticapps.net" },
-      { name: "LedgerApp", url: "https://gentle-grass-0df38ee10.3.azurestaticapps.net" }
+      { name: "BandLedger", url: "https://bandledgerapp.com" },
+      { name: "AdvisorFlow", url: "https://zealous-pebble-02abce610.4.azurestaticapps.net" }
     ]
   },
   {
@@ -153,12 +145,10 @@ const certifications = [
 ] as const;
 
 export default function Home() {
-  const typed = useTypewriter(roles);
-
   return (
-    <main className="bg-white text-gray-400">
+    <main className="bg-white text-gray-700">
       {/* Hero Section */}
-      <section className="bg-[#f9fbff] text-gray-400 py-16 px-6 md:px-10 rounded-3xl shadow-sm border border-gray-200 max-w-6xl mx-auto">
+      <section className="bg-[#f9fbff] text-gray-700 py-16 px-6 md:px-10 rounded-3xl shadow-sm border border-gray-200 max-w-6xl mx-auto">
         <div className="flex flex-col items-center text-center">
           {/* Avatar */}
           <img
@@ -173,14 +163,10 @@ export default function Home() {
             Elusiyan Mathew Eluwole
           </h1>
 
-          {/* Typewriter role line */}
-          <div className="mt-2 min-h-7 text-xl font-semibold text-[#4A90E2]">
-            <span aria-hidden="true">
-              {typed}
-              <span className="inline-block w-0.5 h-5 bg-[#4A90E2] ml-0.5 align-middle animate-pulse" />
-            </span>
-            <span className="sr-only">{roles.join(" · ")}</span>
-          </div>
+          {/* Headline */}
+          <p className="mt-3 text-xl font-semibold text-[#2f6fb8]">
+            Software Developer · Java/Spring Boot and C#/.NET · Financial services
+          </p>
 
           {/* Summary */}
           <p className="mt-4 text-lg leading-relaxed text-gray-700 max-w-2xl">
@@ -189,8 +175,9 @@ export default function Home() {
             <span className="font-semibold text-black">Java, Spring Boot and Kafka</span> and full-stack apps with{" "}
             <span className="font-semibold text-black">C#/.NET, Angular and React</span>. Most recently I built{" "}
             <span className="font-semibold text-black">AdvisorFlow</span>, a Salesforce-backed advisory CRM with Flows,
-            Apex, Lightning Web Components and Microsoft sign-in. I also perform as{" "}
-            <span className="font-semibold text-[#4A90E2]">Royal WoleSax</span>.
+            Apex, Lightning Web Components and Microsoft sign-in, and{" "}
+            <span className="font-semibold text-black">BandLedger</span>, a live app that tracks gig payments for
+            bandleaders and their musicians. I'm looking for a full-time developer role in Winnipeg or remote.
           </p>
 
           {/* Skills */}
@@ -211,7 +198,7 @@ export default function Home() {
             <Link
               to="/projects"
               className="inline-flex items-center rounded-lg px-4 py-2 text-sm font-semibold
-                         bg-[#4A90E2] text-white hover:bg-[#357ABD] focus-visible:outline-none
+                         bg-[#2f6fb8] text-white hover:bg-[#245a96] focus-visible:outline-none
                          focus-visible:ring-2 focus-visible:ring-[#4A90E2] shadow-[0_4px_14px_rgba(74,144,226,0.25)] transition"
             >
               View Projects
@@ -244,7 +231,7 @@ export default function Home() {
               href="https://github.com/eeluwole1"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-[#4A90E2] hover:underline underline-offset-4"
+              className="text-[#2f6fb8] hover:underline underline-offset-4"
             >
               GitHub
             </a>
@@ -252,17 +239,9 @@ export default function Home() {
               href="https://www.linkedin.com/in/mathew-eluwole-59063721a/"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-[#4A90E2] hover:underline underline-offset-4"
+              className="text-[#2f6fb8] hover:underline underline-offset-4"
             >
               LinkedIn
-            </a>
-            <a
-              href="https://royalwolesax.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-[#4f729a] hover:underline underline-offset-4"
-            >
-              Royal WoleSax
             </a>
           </div>
         </div>
@@ -271,7 +250,7 @@ export default function Home() {
       {/* Experience Section */}
       <section className="px-6 pt-20 pb-6 max-w-3xl mx-auto" aria-labelledby="experience-heading">
         <Reveal className="text-center mb-8">
-          <p className="text-xs font-medium uppercase tracking-[0.2em] text-[#4A90E2]">Work</p>
+          <p className="text-xs font-medium uppercase tracking-[0.2em] text-[#2f6fb8]">Work</p>
           <h2 id="experience-heading" className="text-3xl font-bold text-black mt-1">
             Experience
           </h2>
@@ -292,7 +271,7 @@ export default function Home() {
                   {job.company} <span className="font-normal text-gray-500">· {job.location}</span>
                 </p>
                 {job.team && (
-                  <p className="text-xs font-medium uppercase tracking-wide text-[#4A90E2] mt-2">{job.team}</p>
+                  <p className="text-xs font-medium uppercase tracking-wide text-[#2f6fb8] mt-2">{job.team}</p>
                 )}
                 <p className="mt-3 text-sm font-medium text-gray-800">{job.summary}</p>
                 <ul className="mt-2 text-sm text-gray-700 leading-relaxed space-y-1.5 list-disc pl-5">
@@ -310,7 +289,7 @@ export default function Home() {
                           href={product.url}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="font-medium text-[#4A90E2] hover:underline underline-offset-4"
+                          className="font-medium text-[#2f6fb8] hover:underline underline-offset-4"
                         >
                           {product.name} ↗
                         </a>
@@ -339,7 +318,7 @@ export default function Home() {
         <Reveal className="bg-white border border-gray-200 rounded-2xl p-6">
           <h3
             id="other-experience-heading"
-            className="text-sm font-semibold uppercase tracking-wide text-[#4A90E2]"
+            className="text-sm font-semibold uppercase tracking-wide text-[#2f6fb8]"
           >
             Other experience
           </h3>
@@ -362,14 +341,14 @@ export default function Home() {
       {/* Education & Certifications */}
       <section className="px-6 pt-14 pb-6 max-w-3xl mx-auto" aria-labelledby="education-heading">
         <Reveal className="text-center mb-8">
-          <p className="text-xs font-medium uppercase tracking-[0.2em] text-[#4A90E2]">Learning</p>
+          <p className="text-xs font-medium uppercase tracking-[0.2em] text-[#2f6fb8]">Learning</p>
           <h2 id="education-heading" className="text-3xl font-bold text-black mt-1">
-            Education &amp; Certifications
+            Education &amp; Courses
           </h2>
         </Reveal>
         <div className="grid gap-5 md:grid-cols-2">
           <Reveal className="bg-[#f9fbff] border border-gray-200 rounded-2xl p-6 shadow-sm">
-            <h3 className="text-sm font-semibold uppercase tracking-wide text-[#4A90E2]">Education</h3>
+            <h3 className="text-sm font-semibold uppercase tracking-wide text-[#2f6fb8]">Education</h3>
             <ul className="mt-3 space-y-4">
               {education.map((e) => (
                 <li key={e.school}>
@@ -383,7 +362,7 @@ export default function Home() {
             </ul>
           </Reveal>
           <Reveal delayMs={100} className="bg-[#f9fbff] border border-gray-200 rounded-2xl p-6 shadow-sm">
-            <h3 className="text-sm font-semibold uppercase tracking-wide text-[#4A90E2]">Certifications</h3>
+            <h3 className="text-sm font-semibold uppercase tracking-wide text-[#2f6fb8]">Courses &amp; certificates</h3>
             <ul className="mt-3 space-y-2">
               {certifications.map((c) => (
                 <li key={c.name} className="flex items-baseline justify-between gap-3 text-sm">
@@ -399,7 +378,7 @@ export default function Home() {
       {/* About Section */}
       <section className="px-6 pb-20 pt-16 max-w-3xl mx-auto" aria-labelledby="about-heading">
         <Reveal className="text-center">
-          <p className="text-xs font-medium uppercase tracking-[0.2em] text-[#4A90E2]">About</p>
+          <p className="text-xs font-medium uppercase tracking-[0.2em] text-[#2f6fb8]">About</p>
           <h2 id="about-heading" className="text-3xl font-bold text-black mt-1">
             A bit about me
           </h2>
@@ -411,7 +390,7 @@ export default function Home() {
           </p>
           <p className="mt-3 text-gray-700 leading-relaxed">
             Outside of code I perform on saxophone as{" "}
-            <span className="font-semibold text-[#4A90E2]">Royal WoleSax</span>.
+            <span className="font-semibold text-[#2f6fb8]">Royal WoleSax</span>.
           </p>
         </Reveal>
       </section>

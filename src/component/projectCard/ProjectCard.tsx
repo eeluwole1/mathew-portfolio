@@ -13,10 +13,20 @@ export default function ProjectCard({ p }: Props) {
       className="
         h-full bg-[#f6faff] border border-[#4A90E2]/15 rounded-2xl
         shadow-sm hover:shadow-md transition
-        hover:-translate-y-0.5 will-change-transform p-5 flex flex-col justify-between
+        hover:-translate-y-0.5 will-change-transform overflow-hidden flex flex-col justify-between
       "
     >
-      <div>
+      {p.image && (
+        <img
+          src={`${import.meta.env.BASE_URL}${p.image.src}`}
+          alt={p.image.alt}
+          width={720}
+          height={450}
+          loading="lazy"
+          className="w-full aspect-[16/10] object-cover object-top border-b border-[#4A90E2]/15"
+        />
+      )}
+      <div className="p-5 pb-0">
         {/* Title + status */}
         <div className="flex items-center justify-between mb-2">
           <h3 className="text-lg font-semibold text-[#0f2236]">{p.title}</h3>
@@ -33,7 +43,7 @@ export default function ProjectCard({ p }: Props) {
           </span>
         </div>
 
-        <p className="text-sm text-[#334155] mb-3 line-clamp-2">{p.tagline}</p>
+        <p className="text-sm text-[#334155] mb-3">{p.tagline}</p>
 
         {/* tech chips */}
         <div className="flex flex-wrap gap-2 mb-4">
@@ -67,7 +77,8 @@ export default function ProjectCard({ p }: Props) {
       </div>
 
       {/* actions: live site first, then code */}
-      <div className="flex gap-2 mt-5">
+      <div className="p-5 pt-0">
+        <div className="flex gap-2 mt-5">
         {p.links.map((link) => (
           <a
             key={link.url}
@@ -79,12 +90,14 @@ export default function ProjectCard({ p }: Props) {
               "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#4A90E2]",
               link.kind === "demo"
                 ? "border border-[#4A90E2] text-[#1f3b5b] hover:bg-[#eaf2fe]"
-                : "bg-[#4A90E2] text-white hover:bg-[#357ABD] shadow-[0_3px_10px_rgba(74,144,226,0.25)]"
+                : "bg-[#2f6fb8] text-white hover:bg-[#245a96] shadow-[0_3px_10px_rgba(74,144,226,0.25)]"
             ].join(" ")}
           >
             {link.label}
           </a>
         ))}
+        </div>
+        {p.note && <p className="mt-3 text-xs text-[#475569]">{p.note}</p>}
       </div>
     </article>
   );

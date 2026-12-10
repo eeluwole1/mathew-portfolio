@@ -35,10 +35,10 @@ export default function Contact() {
       />
 
       <div className="relative mx-auto max-w-3xl px-4 py-16">
-        <p className="text-xs font-medium uppercase tracking-[0.2em] text-[#4A90E2]">Get in touch</p>
+        <p className="text-xs font-medium uppercase tracking-[0.2em] text-[#2f6fb8]">Get in touch</p>
         <h1 className="text-4xl font-bold mt-1">Contact</h1>
         <p className="text-gray-600 mt-3 leading-relaxed max-w-lg">
-          I’m open to full-stack roles, freelance work, and collaborations. The fastest way to reach me is by email.
+          I’m looking for a full-time software developer role in Winnipeg or remote, in Java/Spring Boot or C#/.NET. The fastest way to reach me is by email.
         </p>
 
         <div className="mt-10 grid gap-4 sm:grid-cols-3">
@@ -52,14 +52,14 @@ export default function Contact() {
                 "group flex flex-col items-center text-center gap-3 rounded-2xl border p-6",
                 "shadow-sm transition hover:-translate-y-0.5 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#4A90E2]",
                 c.primary
-                  ? "bg-[#4A90E2] border-[#4A90E2] text-white sm:col-span-1"
+                  ? "bg-[#2f6fb8] border-[#2f6fb8] text-white sm:col-span-1"
                   : "bg-[#f6faff] border-[#4A90E2]/15 text-[#0f2236]"
               ].join(" ")}
             >
               <span
                 className={[
                   "flex h-11 w-11 items-center justify-center rounded-full",
-                  c.primary ? "bg-white/15" : "bg-[#eaf2fe] text-[#4A90E2]"
+                  c.primary ? "bg-white/15" : "bg-[#eaf2fe] text-[#2f6fb8]"
                 ].join(" ")}
               >
                 <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">

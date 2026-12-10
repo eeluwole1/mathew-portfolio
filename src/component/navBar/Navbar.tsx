@@ -16,7 +16,7 @@ export default function Navbar() {
           to="/"
           className="font-bold tracking-tight text-black hover:opacity-80 transition"
         >
-          Mathew • Portfolio
+          Mathew Eluwole
         </Link>
 
         {/* Nav Links */}
