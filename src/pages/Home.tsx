@@ -33,7 +33,7 @@ const experience: Job[] = [
     company: "Zespida Technologies",
     role: "Founder & Software Developer (Self-employed)",
     location: "Winnipeg, MB",
-    dates: "Aug 2026 – Present",
+    dates: "Aug 2026 - Present",
     summary:
       "Building and running web products for my own company and for clients, from the data model and security to cloud deployment.",
     bullets: [
@@ -53,7 +53,7 @@ const experience: Job[] = [
     role: "Software Developer (Intern)",
     team: "Data Automation & Platform Engineering",
     location: "Winnipeg, MB · Hybrid",
-    dates: "May 2026 – Aug 2026",
+    dates: "May 2026 - Aug 2026",
     summary:
       "Built and supported enterprise Java services that automate customer address changes for a national insurer.",
     bullets: [
@@ -69,7 +69,7 @@ const experience: Job[] = [
     company: "Skybridge Americas Inc.",
     role: "IT Help Desk Technician (Co-op)",
     location: "Winnipeg, MB",
-    dates: "Jan 2026 – Apr 2026",
+    dates: "Jan 2026 - Apr 2026",
     summary:
       "Moved into the Technology Department after three years on Skybridge's customer service team, supporting staff across the US and Canada.",
     bullets: [
@@ -83,7 +83,7 @@ const experience: Job[] = [
     company: "Ready Made Solution Inc",
     role: "Full-Stack Software Developer",
     location: "Winnipeg, MB · Remote, contract",
-    dates: "Apr 2025 – Dec 2025",
+    dates: "Apr 2025 - Dec 2025",
     summary: "Delivered front-end and back-end features for Ajo Pro 3.0, a contribution-savings platform.",
     bullets: [
       "Built responsive, reusable customer-facing components with React, Next.js, TypeScript and Tailwind CSS",
@@ -97,7 +97,7 @@ const experience: Job[] = [
     company: "Classic Systems Limited",
     role: "Software Engineer (Freelance)",
     location: "Nigeria",
-    dates: "Sep 2018 – Nov 2021",
+    dates: "Sep 2018 - Nov 2021",
     summary: "Maintained and improved client software, with a focus on quality and security.",
     bullets: [
       "Investigated and resolved software defects through debugging and code analysis to improve reliability",
@@ -113,7 +113,7 @@ const otherExperience = [
   {
     role: "Customer Service Representative",
     company: "Skybridge Americas Inc.",
-    dates: "Nov 2022 – Dec 2025",
+    dates: "Nov 2022 - Dec 2025",
     detail:
       "Resolved customer issues with empathy, escalating complex cases appropriately, working in VMware and Citrix virtual environments."
   }
@@ -124,13 +124,13 @@ const education = [
     school: "Red River College Polytechnic",
     credential: "Application Development & Delivery Diploma",
     location: "Winnipeg, MB",
-    dates: "Jan 2024 – Jun 2026"
+    dates: "Jan 2024 - Jun 2026"
   },
   {
     school: "Yaba College of Technology",
     credential: "Higher National Diploma (HND), Computer Science",
     location: "Lagos, Nigeria",
-    dates: "Aug 2016 – Oct 2018"
+    dates: "Aug 2016 - Oct 2018"
   }
 ] as const;
 
@@ -139,7 +139,7 @@ const certifications = [
   { name: "Building Angular and ASP.NET Web API Apps", date: "Sep 2026" },
   { name: "DevSecOps Pipeline in AWS", date: "Sep 2026" },
   { name: "Spring with GraphQL", date: "Aug 2026" },
-  { name: "AWS Academy Graduate – Cloud Foundations", date: "Dec 2025" },
+  { name: "AWS Academy Graduate - Cloud Foundations", date: "Dec 2025" },
   { name: "Introduction to MongoDB", date: "Dec 2024" },
   { name: "Cyber Security and IT Support", date: "Mar 2024" }
 ] as const;
